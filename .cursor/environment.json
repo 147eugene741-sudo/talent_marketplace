@@ -1,0 +1,10 @@
+{
+  "install": "pnpm install",
+  "start": "bash /workspace/scripts/start-vite.sh",
+  "terminals": [
+    {
+      "name": "vite-logs",
+      "command": "tail -F /tmp/vite-dev.log"
+    }
+  ]
+}
