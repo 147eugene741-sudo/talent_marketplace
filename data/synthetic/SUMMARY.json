@@ -1,0 +1,11 @@
+{
+  "employees": 80,
+  "experts": 18,
+  "skills": 12,
+  "skill_signals": 453,
+  "gaps": 271,
+  "open_slots": 114,
+  "completed_bookings": 30,
+  "holdout_queries": 60,
+  "file": "data/synthetic/marketplace_seed.json"
+}
